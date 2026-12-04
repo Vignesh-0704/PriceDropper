@@ -6,7 +6,7 @@ We made it using plain HTML, CSS and JavaScript, so there is nothing to install.
 
 ## Try it
 
-Live version: https://YOUR-USERNAME.github.io/PriceDropper/
+Live version: https://vignesh-0704.github.io/PriceDropper/
 
 ## What it does
 
@@ -41,7 +41,7 @@ This project helped us practise using HTML forms, styling with CSS, handling use
 
 ## Team
 
-- YOUR NAME
+- Vignesh
 - TEAMMATE 2 NAME
 - TEAMMATE 3 NAME
 
