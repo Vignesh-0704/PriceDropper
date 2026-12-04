@@ -1,0 +1,2 @@
+# PriceDropper
+Smart Discount Calculator
