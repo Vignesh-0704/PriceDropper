@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PriceDropper – Smart Discount Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header class="card-header">
+      <h1>PriceDropper</h1>
+      <p>Enter a price and a discount to see what you really pay.</p>
+    </header>
+
+    <form id="discount-form" novalidate>
+      <div class="field">
+        <label for="price">Original price</label>
+        <div class="input-wrap">
+          <span class="affix">₹</span>
+          <input type="text" id="price" inputmode="decimal" placeholder="e.g. 1500" autocomplete="off">
+        </div>
+        <small class="error" id="price-error" role="alert"></small>
+      </div>
+
+      <div class="field">
+        <label for="discount">Discount</label>
+        <div class="input-wrap">
+          <input type="text" id="discount" inputmode="decimal" placeholder="e.g. 25" autocomplete="off">
+          <span class="affix">%</span>
+        </div>
+        <small class="error" id="discount-error" role="alert"></small>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="btn primary">Calculate</button>
+        <button type="button" id="reset" class="btn secondary">Reset</button>
+      </div>
+    </form>
+
+    <section id="result" class="result hidden" aria-live="polite">
+      <div class="final">
+        <span class="label">You pay</span>
+        <strong id="final-amount">₹0.00</strong>
+      </div>
+      <dl class="breakdown">
+        <div><dt>Original price</dt><dd id="orig-amount">₹0.00</dd></div>
+        <div><dt>Discount amount</dt><dd id="saved-amount">₹0.00</dd></div>
+        <div><dt>Discount rate</dt><dd id="rate">0%</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
